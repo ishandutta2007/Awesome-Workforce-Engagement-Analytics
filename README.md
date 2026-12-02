@@ -136,34 +136,34 @@ Thank you for exploring **Awesome-Workforce-Engagement-Analytics**! 🙏 If you 
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Apache Superset](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+- **[Apache Superset](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Modern open-source data exploration and BI platform for dashboarding engagement metrics (eNPS trends, driver scores, response rates, and retention cohorts) on top of survey data stored in a database.
 
-- **[Metabase](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Open-source BI and analytics tool for building self-hosted engagement dashboards, tracking pulse survey trends, and correlating HRIS data with sentiment scores.
 
-- **[Formbricks](https://github.com/formbricks/formbricks)** [![GitHub stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
+- **[Formbricks](https://github.com/formbricks/formbricks)** [![GitHub_Stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
   Open-source survey and experience management platform with in-app and link-based survey capabilities; adaptable for internal employee listening and pulse checks when paired with HRIS data.
 
-- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   Open-source HRMS with employee feedback, appraisal workflows, and lifecycle tracking; serves as an employee data foundation for building custom engagement analytics.
 
-- **[HeyForm](https://github.com/heyform/heyform)** [![GitHub stars](https://img.shields.io/github/stars/heyform/heyform?style=social&color=white)](https://github.com/heyform/heyform/stargazers)  
+- **[HeyForm](https://github.com/heyform/heyform)** [![GitHub_Stars](https://img.shields.io/github/stars/heyform/heyform?style=social&color=white)](https://github.com/heyform/heyform/stargazers)  
   Open-source form and survey builder with conditional logic, analytics, and self-hosting support; well-suited for anonymous employee pulse surveys and onboarding feedback.
 
-- **[SurveyJS](https://github.com/surveyjs/survey-library)** [![GitHub stars](https://img.shields.io/github/stars/surveyjs/survey-library?style=social&color=white)](https://github.com/surveyjs/survey-library/stargazers)  
+- **[SurveyJS](https://github.com/surveyjs/survey-library)** [![GitHub_Stars](https://img.shields.io/github/stars/surveyjs/survey-library?style=social&color=white)](https://github.com/surveyjs/survey-library/stargazers)  
   Extensible JavaScript survey and form library for embedding custom employee engagement questionnaires, eNPS widgets, and multi-language pulse surveys directly into internal portals.
 
-- **[LimeSurvey](https://github.com/LimeSurvey/LimeSurvey)** [![GitHub stars](https://img.shields.io/github/stars/LimeSurvey/LimeSurvey?style=social&color=white)](https://github.com/LimeSurvey/LimeSurvey/stargazers)  
+- **[LimeSurvey](https://github.com/LimeSurvey/LimeSurvey)** [![GitHub_Stars](https://img.shields.io/github/stars/LimeSurvey/LimeSurvey?style=social&color=white)](https://github.com/LimeSurvey/LimeSurvey/stargazers)  
   Mature open-source survey platform that can be configured for employee pulse surveys and eNPS tracking; self-hosted with extensive question types, anonymization controls, and reporting.
 
-- **[Horilla](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[Horilla](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   Open-source HRMS built with Python/Django featuring performance management, employee feedback, and attendance/turnover tracking for workforce analytics.
 
-- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   Established open-source HR management system with performance appraisal, employee self-service, and HR reporting modules that can feed into retention and engagement pipelines.
 
-- **[employee-pulse-survey-enps-engine (ejajmahmud)](https://github.com/ejajmahmud/employee-pulse-survey-enps-engine-fastapi-cve-patch-bot-v2026-b63)** [![GitHub stars](https://img.shields.io/github/stars/ejajmahmud/employee-pulse-survey-enps-engine-fastapi-cve-patch-bot-v2026-b63?style=social&color=white)](https://github.com/ejajmahmud/employee-pulse-survey-enps-engine-fastapi-cve-patch-bot-v2026-b63/stargazers)  
+- **[employee-pulse-survey-enps-engine (ejajmahmud)](https://github.com/ejajmahmud/employee-pulse-survey-enps-engine-fastapi-cve-patch-bot-v2026-b63)** [![GitHub_Stars](https://img.shields.io/github/stars/ejajmahmud/employee-pulse-survey-enps-engine-fastapi-cve-patch-bot-v2026-b63?style=social&color=white)](https://github.com/ejajmahmud/employee-pulse-survey-enps-engine-fastapi-cve-patch-bot-v2026-b63/stargazers)  
   Enterprise-grade pulse survey and eNPS engine built with Python 3.12, LangChain, and FastAPI; collects weekly sentiment feedback, calculates Employee Net Promoter Scores, and identifies burnout trends; includes Docker containerization and CI/CD via GitHub Actions; MIT licensed.
 
 **Frameworks for building custom systems**: Combine **LimeSurvey**, **Formbricks**, or **HeyForm** for survey collection, **employee-pulse-survey-enps-engine** as a reference architecture for automated eNPS and burnout detection, and **Apache Superset** or **Metabase** for dashboards tracking trends over time. Store survey responses in PostgreSQL and join with HRIS data (**Frappe HR**, **Horilla**, or **OrangeHRM**) for attrition correlation analysis similar to the Retention quadrants offered by TinyPulse.
