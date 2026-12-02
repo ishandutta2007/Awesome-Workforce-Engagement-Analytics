@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.35" />
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#e0e7ff" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)" />
+
+  <!-- Subtle Grid -->
+  <g stroke="#334155" stroke-width="0.6" opacity="0.25">
+    <line x1="0" y1="60" x2="1200" y2="60" />
+    <line x1="0" y1="120" x2="1200" y2="120" />
+    <line x1="0" y1="180" x2="1200" y2="180" />
+    <line x1="0" y1="240" x2="1200" y2="240" />
+    <line x1="200" y1="0" x2="200" y2="300" />
+    <line x1="400" y1="0" x2="400" y2="300" />
+    <line x1="600" y1="0" x2="600" y2="300" />
+    <line x1="800" y1="0" x2="800" y2="300" />
+    <line x1="1000" y1="0" x2="1000" y2="300" />
+  </g>
+
+  <!-- Animated Background Engagement Wave -->
+  <path d="M 0 220 Q 150 170 300 210 T 600 190 T 900 215 T 1200 180 L 1200 300 L 0 300 Z" fill="url(#waveGrad)" opacity="0.35">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M 0 220 Q 150 170 300 210 T 600 190 T 900 215 T 1200 180 L 1200 300 L 0 300 Z;
+              M 0 200 Q 150 230 300 185 T 600 215 T 900 180 T 1200 210 L 1200 300 L 0 300 Z;
+              M 0 220 Q 150 170 300 210 T 600 190 T 900 215 T 1200 180 L 1200 300 L 0 300 Z" />
+  </path>
+
+  <!-- Animated Floating Metric Pills (kept at edges/bottom so title stays clear) -->
+  <g opacity="0.85">
+    <rect x="60" y="34" width="130" height="28" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="4.5s" repeatCount="indefinite" />
+    </rect>
+    <text x="125" y="53" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#38bdf8" text-anchor="middle" font-weight="600">
+      eNPS +42
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="4.5s" repeatCount="indefinite" />
+    </text>
+
+    <rect x="1000" y="34" width="145" height="28" rx="14" fill="#1e293b" stroke="#a855f7" stroke-width="1">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,6; 0,0" dur="5s" repeatCount="indefinite" />
+    </rect>
+    <text x="1072" y="53" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#c084fc" text-anchor="middle" font-weight="600">
+      Retention 94%
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,6; 0,0" dur="5s" repeatCount="indefinite" />
+    </text>
+
+    <rect x="80" y="236" width="150" height="28" rx="14" fill="#1e293b" stroke="#34d399" stroke-width="1">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 6,0; 0,0" dur="5.5s" repeatCount="indefinite" />
+    </rect>
+    <text x="155" y="255" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#34d399" text-anchor="middle" font-weight="600">
+      Pulse Sentiment
+      <animateTransform attributeName="transform" type="translate" values="0,0; 6,0; 0,0" dur="5.5s" repeatCount="indefinite" />
+    </text>
+
+    <rect x="970" y="236" width="160" height="28" rx="14" fill="#1e293b" stroke="#f472b6" stroke-width="1">
+      <animateTransform attributeName="transform" type="translate" values="0,0; -6,0; 0,0" dur="4.8s" repeatCount="indefinite" />
+    </rect>
+    <text x="1050" y="255" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#f472b6" text-anchor="middle" font-weight="600">
+      Driver Analytics
+      <animateTransform attributeName="transform" type="translate" values="0,0; -6,0; 0,0" dur="4.8s" repeatCount="indefinite" />
+    </text>
+  </g>
+
+  <!-- Foreground Title & Subtitle (always on top, unobstructed) -->
+  <g>
+    <rect x="190" y="88" width="820" height="124" rx="14" fill="#0f172a" fill-opacity="0.72" stroke="#475569" stroke-width="1" />
+    <text x="600" y="142" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="url(#titleGrad)" text-anchor="middle">
+      Awesome Workforce Engagement Analytics
+    </text>
+    <text x="600" y="180" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="17" fill="#cbd5e1" text-anchor="middle">
+      Employee Listening, Sentiment Analysis &amp; Retention Intelligence
+    </text>
+  </g>
+</svg>
